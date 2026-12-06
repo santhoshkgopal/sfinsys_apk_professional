@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download Sfinsys App</title>
+    <meta name="description" content="Download Sfinsys — Master Combined Ledger application for Android and Desktop to manage accounts, entries, and financial records easily.">
+    
+    <!-- Open Graph / Link Preview Meta Tags -->
+    <meta property="og:title" content="Sfinsys — Master Combined Ledger">
+    <meta property="og:description" content="A simple, reliable ledger and financial management application to track accounts, entries, and balances across Android and Desktop.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='512' height='512' viewBox='0 0 512 512'%3E%3Cdefs%3E%3CradialGradient id='bg' cx='42%25' cy='38%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%231b6ec2'/%3E%3Cstop offset='100%25' stop-color='%230b3d7a'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='512' height='512' fill='url(%23bg)'/%3E%3Crect x='136' y='76' width='240' height='240' rx='54' fill='none' stroke='%23fbbd14' stroke-width='11'/%3E%3Ccircle cx='322' cy='128' r='16' fill='%23fbbd14'/%3E%3Ctext x='256' y='252' font-family='Arial, Helvetica, sans-serif' font-size='155' font-weight='900' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3Ctext x='256' y='405' font-family='Arial, Helvetica, sans-serif' font-size='56' font-weight='900' fill='%23ffffff' text-anchor='middle'%3ESfinsys%3C/text%3E%3C/svg%3E">
+
+    <!-- Favicon (App Icon in Browser Tab) -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3CradialGradient id='g' cx='40%25' cy='35%25' r='70%25'%3E%3Cstop offset='0%25' stop-color='%231b6ec2'/%3E%3Cstop offset='100%25' stop-color='%230b3d7a'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='22' fill='url(%23g)'/%3E%3Crect x='8' y='8' width='84' height='84' rx='18' fill='none' stroke='%23fbbd14' stroke-width='5'/%3E%3Ccircle cx='74' cy='26' r='6.5' fill='%23fbbd14'/%3E%3Ctext x='50' y='72' font-family='Arial, Helvetica, sans-serif' font-size='60' font-weight='900' fill='%23ffffff' text-anchor='middle'%3ES%3C/text%3E%3C/svg%3E">
+
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #d7e3f3;
+            color: #0f172a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .card {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 18px;
+            box-shadow: 0 12px 30px rgba(11, 61, 122, 0.22);
+            overflow: hidden;
+            max-width: 410px;
+            width: 100%;
+            text-align: center;
+        }
+        .card-header {
+            background: radial-gradient(circle at 35% 30%, #1b6ec2 0%, #0e4a92 60%, #0a366c 100%);
+            padding: 28px 24px 24px;
+            color: #ffffff;
+        }
+        .app-icon {
+            width: 82px;
+            height: 82px;
+            background: radial-gradient(circle at 38% 35%, #1d75ce 0%, #0e4c96 75%, #0a3973 100%);
+            border-radius: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0 auto 14px;
+            box-shadow: 0 8px 20px rgba(6, 28, 58, 0.45);
+            overflow: hidden;
+        }
+        h1 {
+            margin: 0 0 4px;
+            font-size: 26px;
+            font-weight: 900;
+            color: #ffffff;
+            letter-spacing: 0.3px;
+        }
+        .subtitle {
+            font-size: 13px;
+            font-weight: 600;
+            color: #e2e8f0;
+            margin-bottom: 8px;
+        }
+        .version {
+            display: inline-block;
+            background: rgba(251, 189, 20, 0.16);
+            border: 1px solid rgba(251, 189, 20, 0.55);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #fef3c7;
+        }
+        .card-body {
+            padding: 24px;
+        }
+        .about-box {
+            background: #f1f6fc;
+            border: 1px solid #dbe7f5;
+            border-radius: 12px;
+            padding: 12px 14px;
+            margin-bottom: 18px;
+            text-align: left;
+            font-size: 13px;
+            line-height: 1.5;
+            color: #334155;
+        }
+        .about-box strong {
+            color: #0e4a92;
+            display: block;
+            margin-bottom: 3px;
+            font-size: 13.5px;
+        }
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(135deg, #1b6ec2 0%, #0e4a92 100%);
+            color: #ffffff;
+            border-bottom: 3px solid #fbbd14;
+            text-decoration: none;
+            font-size: 16px;
+            font-weight: 800;
+            padding: 14px 28px;
+            border-radius: 12px;
+            width: 100%;
+            box-sizing: border-box;
+            box-shadow: 0 6px 16px rgba(14, 74, 146, 0.32);
+            transition: opacity 0.2s ease, transform 0.1s ease;
+        }
+        .download-btn:hover {
+            opacity: 0.93;
+        }
+        .desktop-btn {
+            display: inline-block;
+            margin-top: 12px;
+            background: #0a366c;
+            color: #ffffff;
+            border: 1px solid #082952;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 700;
+            padding: 12px 24px;
+            border-radius: 12px;
+            width: 100%;
+            box-sizing: border-box;
+            transition: background 0.2s ease;
+        }
+        .desktop-btn:hover {
+            background: #124d94;
+        }
+        .password-note {
+            margin-top: 16px;
+            background-color: #fffbeb;
+            border: 1px solid #fde68a;
+            color: #92400e;
+            padding: 10px 14px;
+            border-radius: 10px;
+            font-size: 13px;
+            font-weight: 700;
+        }
+        .password-note span {
+            color: #0e4a92;
+            font-weight: 900;
+            letter-spacing: 1px;
+        }
+        .instructions {
+            margin-top: 16px;
+            text-align: left;
+            background-color: #f8fafc;
+            padding: 16px;
+            border-radius: 12px;
+            font-size: 13px;
+            color: #334155;
+            border: 1px solid #e2e8f0;
+        }
+        .instructions strong {
+            color: #0e4a92;
+            display: block;
+            margin-bottom: 6px;
+            font-size: 13.5px;
+        }
+        .instructions ol {
+            margin: 0;
+            padding-left: 18px;
+        }
+        .instructions li {
+            margin-bottom: 5px;
+            line-height: 1.4;
+        }
+        .instructions b {
+            color: #0f172a;
+        }
+        .footer {
+            margin-top: 20px;
+            padding-top: 14px;
+            border-top: 1px solid #e2e8f0;
+            font-size: 12px;
+            color: #64748b;
+        }
+        .footer span {
+            color: #0e4a92;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="card-header">
+            <div class="app-icon">
+                <svg width="82" height="82" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <defs>
+                        <radialGradient id="iconBg" cx="38%" cy="35%" r="70%">
+                            <stop offset="0%" stop-color="#1d75ce"/>
+                            <stop offset="75%" stop-color="#0e4c96"/>
+                            <stop offset="100%" stop-color="#0a3973"/>
+                        </radialGradient>
+                        <filter id="sShadow" x="-20%" y="-20%" width="140%" height="140%">
+                            <feDropShadow dx="0" dy="3" stdDeviation="2.5" flood-color="#062246" flood-opacity="0.5"/>
+                        </filter>
+                    </defs>
+                    <rect width="100" height="100" rx="20" fill="url(#iconBg)"/>
+                    <rect x="6" y="6" width="88" height="88" rx="18" stroke="#fbbd14" stroke-width="3.6" fill="none"/>
+                    <circle cx="74" cy="25.5" r="4.6" fill="#fbbd14"/>
+                    <text x="49" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="60" font-weight="800" fill="#ffffff" text-anchor="middle" filter="url(#sShadow)">S</text>
+                </svg>
+            </div>
+            <h1>Sfinsys</h1>
+            <div class="subtitle">Master Combined Ledger</div>
+            <div class="version">Android Application (APK)</div>
+        </div>
+
+        <div class="card-body">
+            <div class="about-box">
+                <strong>About Sfinsys</strong>
+                A clean, all-in-one Master Combined Ledger app designed to manage accounts, track financial entries, and view consolidated balances seamlessly on Android and Desktop.
+            </div>
+
+            <a href="./sfinsys.apk" download="sfinsys.apk" class="download-btn">
+                Download Sfinsys.apk
+            </a>
+
+            <a href="https://santhoshkgopal.github.io/sfinsys/" target="_blank" rel="noopener noreferrer" class="desktop-btn">
+                For Desktop Link — Click Here
+            </a>
+
+            <div class="password-note">
+                Note: Default Password — <span>1234</span>
+            </div>
+
+            <div class="instructions">
+                <strong>Installation Guide:</strong>
+                <ol>
+                    <li>Tap the <b>Download Sfinsys.apk</b> button above.</li>
+                    <li>If prompted by your browser, tap <b>Download anyway</b>.</li>
+                    <li>Open the downloaded file from your notifications or <b>Downloads</b> folder.</li>
+                    <li>If asked, enable <b>Install from Unknown Sources</b> in your phone settings, then tap <b>Install</b>.</li>
+                </ol>
+            </div>
+
+            <div class="footer">
+                Maintained and developed by <span>Santhoshgopal</span>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
